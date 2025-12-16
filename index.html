@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sabor Colombiano | Inicio</title>
+  <link rel="stylesheet" href="index.css">
+  
+</head>
+
+<body>
+
+  <header>
+    <h1>Sabor Colombiano</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="blog.html">Blog</a>
+      <a href="perfil.html">Perfil</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- BUSCADOR -->
+    <section class="search-box">
+      <h2>Buscar regiones</h2>
+      <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Escribe el nombre de una región..."
+        onkeyup="filtrarRegiones()"
+      >
+    </section>
+
+    <section>
+      <h2>Bienvenido a Sabor Colombiano</h2>
+      <p>
+        Sabor Colombiano es una aplicación educativa creada con el objetivo de
+        resaltar la diversidad gastronómica de Colombia. A través de esta
+        plataforma, los usuarios pueden conocer las tradiciones culinarias
+        de las diferentes regiones del país.
+      </p>
+      <p>
+        El proyecto busca promover la cultura, la identidad y el valor de la
+        cocina tradicional colombiana, presentando información clara y
+        organizada sobre platos típicos, ingredientes y costumbres regionales.
+      </p>
+    </section>
+
+    <section>
+      <h2>Regiones de Colombia</h2>
+
+      <div class="grid" id="regionGrid">
+
+        <article class="card" data-name="caribe">
+          <img src="/imagenes/restaurante.jpg" alt="Región Caribe">
+          <div class="info">
+            <h3>Región Caribe</h3>
+            <p>
+              Caracterizada por sabores frescos, uso de coco y pescados.
+            </p>
+          </div>
+        </article>
+
+        <article class="card" data-name="andina">
+          <img src="/imagenes/region-andina.jpg" alt="Región Andina">
+          <div class="info">
+            <h3>Región Andina</h3>
+            <p>
+              Reconocida por sus sopas, arepas y platos tradicionales.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 Sabor Colombiano - Proyecto académico</p>
+  </footer>
+
+  <script src="index.js"></script>
+
+</body>
+</html>
